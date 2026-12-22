@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Configuração salva pelo plugin (IP, número de série, check code): nunca no repositório
+settings.json
+.install_state.json
+job.gcode
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Claude Code: ajustes locais da máquina
+.claude/settings.local.json
